@@ -1,9 +1,3 @@
-<html>
-  <head>
- <title>Benevenuti nella mia pagina!</title>
- <link rel="stylesheet" href="stile.css" type="text/css" />
-  </head>
-   <body><html>
  body{
   margin: 0 5%;
   border: 3px solid #ea7c26;
@@ -78,7 +72,7 @@ div.procedimento{
   border: 1px black solid;
   padding: 15px;
   background-color: #fff;
-  text-align: under;
+  text-align: left;
 }
 
 /* MENU BACK */
@@ -88,4 +82,56 @@ div.backmenu{
   width: 40%;
   background-color: #ea7c26;
   padding: 10px;
+}
+
+#menu-toggle {
+  display: none;
+}
+
+.menu-button {
+  display: inline-block;
+  margin: 20px;
+  padding: 10px 15px;
+  background-color: #f2c94c;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+/* MENU LATERALE indice.html*/
+
+.menu-laterale {
+  position: fixed;
+  top: 0;
+  left: -250px;
+  width: 220px;
+  height: 100%;
+  background-color: #fff4cc;
+  padding: 20px;
+  box-shadow: 2px 0 8px rgba(0,0,0,0.2);
+  transition: left 0.3s ease;
+  z-index: 1000;
+}
+
+.menu-laterale h3 {
+  margin-top: 20px;
+}
+
+.menu-laterale a {
+  display: block;
+  margin: 10px 0;
+  color: black;
+  text-decoration: none;
+}
+
+.menu-laterale a:hover {
+  text-decoration: underline;
+}
+
+#menu-toggle:checked ~ .menu-laterale {
+  left: 0;
+}
+
+.contenuto {
+  padding: 20px;
 }
