@@ -1,0 +1,91 @@
+<html>
+  <head>
+ <title>Benevenuti nella mia pagina!</title>
+ <link rel="stylesheet" href="stile.css" type="text/css" />
+  </head>
+   <body><html>
+ body{
+  margin: 0 5%;
+  border: 3px solid #ea7c26;
+  background-color: #ffa500;
+  font-family: Arial, sans-serif;
+}
+
+h1, h2, h3{
+  color: #ffe6cb;
+}
+
+a{
+  text-decoration-color: #ffe6cb;
+}
+
+/* HEADER */
+.header {
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  padding: 10px 20px;
+  background-color: #ea7c26;
+}
+
+.header img {
+  width: 120px;
+  height: auto;
+}
+
+/* TITOLO NOME RICETTA */
+div.nome{
+  text-align: center;
+  width: 100%;
+  background-color: #ea7c26;
+  padding: 10px;
+}
+
+/* CONTAINER FLEX (IMMAGINE + INGREDIENTI) */
+.contenitore-flex {
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  gap: 30px;
+  margin-top: 20px;
+}
+
+/* IMMAGINE */
+.immagine-abbraccio {
+  width: 40%;
+  text-align: center;
+}
+
+.immagine-abbraccio img {
+  width: 100%;
+  height: auto;
+  border-radius: 8px;
+}
+
+/* INGREDIENTI */
+div.ingredienti{
+  width: 40%;
+  border: 1px black solid;
+  padding: 15px;
+  background-color: #fff;
+  text-align: center;
+}
+
+/* PROCEDIMENTO */
+div.procedimento{
+  margin: 20px auto;
+  width: 60%;
+  border: 1px black solid;
+  padding: 15px;
+  background-color: #fff;
+  text-align: under;
+}
+
+/* MENU BACK */
+div.backmenu{
+  text-align: center;
+  margin: 20px auto;
+  width: 40%;
+  background-color: #ea7c26;
+  padding: 10px;
+}
