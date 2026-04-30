@@ -135,3 +135,37 @@ div.backmenu{
 .contenuto {
   padding: 20px;
 }
+
+/* aggiunta pagina principale */
+
+.close-menu {
+  display: inline-block;
+  margin-bottom: 20px;
+  padding: 8px 12px;
+  background-color: #ea7c26;
+  color: white;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+.hero {
+  width: 80%;
+  margin: 20px auto;
+  text-align: center;
+  background-color: #fff;
+  padding: 15px;
+  border-radius: 8px;
+}
+
+.hero img {
+  width: 100%;
+  max-width: 700px;
+  height: auto;
+  border-radius: 8px;
+}
+
+.hero p {
+  font-size: 18px;
+  color: #333;
+}
